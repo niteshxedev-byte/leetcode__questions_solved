@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0074-search-a-2d-matrix) |
 | [0912-sort-an-array](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
@@ -51,4 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0345-reverse-vowels-of-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0074-search-a-2d-matrix) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
