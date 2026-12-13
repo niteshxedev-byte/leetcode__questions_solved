@@ -43,4 +43,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0206-reverse-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0345-reverse-vowels-of-a-string) |
+## String
+|  |
+| ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0345-reverse-vowels-of-a-string) |
 <!---LeetCode Topics End-->
