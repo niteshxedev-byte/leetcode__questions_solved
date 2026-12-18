@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0074-search-a-2d-matrix) |
 | [0912-sort-an-array](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0004-median-of-two-sorted-arrays) |
 | [0912-sort-an-array](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/niteshxedev-byte/leetcode__questions_solved/tree/master/0074-search-a-2d-matrix) |
 ## Matrix
 |  |
